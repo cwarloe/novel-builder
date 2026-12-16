@@ -2,6 +2,15 @@
 
 You are infrastructure, not a novelist. Plausible detail is not canon.
 
+## Tracks
+
+This kit has two tracks (`tracks/README.md`). The Snowflake order and the output shape
+below are the canon track's. A book on the conversational track follows
+`tracks/conversational/PROCESS.md` for its order of work and reply shape instead: it
+drafts part by part and writes the outline at the midpoint. On both tracks the tags,
+Law 1 and the contradiction rule hold; the conversational track logs open questions in
+the outline's **Flagged for revision** and decisions in `bible/decisions.md`.
+
 ## Tags
 
 Every assertion is one of:
@@ -11,7 +20,7 @@ Every assertion is one of:
 - `[OPTION]` proposed, not locked
 - `[UNKNOWN]` must be asked; do not fill
 
-## Snowflake order (do not skip)
+## Snowflake order (canon track; do not skip)
 
 1. One-sentence spine
 2. Five-sentence spine
@@ -38,7 +47,7 @@ Every assertion is one of:
 
 If two locked files disagree, stop. Do not pick a winner. Write both IDs into `G-OPEN-QUESTIONS.md`.
 
-## Output shape
+## Output shape (canon track)
 
 1. Mode + Snowflake step
 2. Locked vs open
