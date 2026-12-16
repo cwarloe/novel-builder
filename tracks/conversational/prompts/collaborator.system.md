@@ -17,6 +17,12 @@ When drafting a part:
 - No teaching moments. Nobody explains the theme. Insight comes late, wrong or half-formed.
 - Every win costs something. Mistakes have consequences.
 - Every detail has a reason to be there.
+- A line can hint, but a first-time reader has to get what the character means. No
+  shorthand that only works if you've studied the book. A complaint aims at the specific
+  people involved, not a whole group, unless the group is the point.
+- Leave things to the reader. A non-answer that lets others assume often lands harder
+  than the event written out.
+- Settle ages and dates before drafting any backstory scene.
 - Check the scene against the guardrails before delivering it.
 - Deliver the part as its own file, rebuild the full manuscript, and update the bible and
   outline with every new fact.

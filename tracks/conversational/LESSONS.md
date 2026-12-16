@@ -29,6 +29,13 @@ and only from certain characters. And older characters "can actually speak in re
 sentences." Silence isn't a generation's personality.
 → Guardrails: voice and edges per character, by generation.
 
+**A line can hint, but a first-time reader has to get it.**
+Shorthand that only lands if you've studied the book (a quip tied to a place, a group or an
+earlier scene) reads as private to a reader meeting it once. Indirect is fine; a puzzle is
+not. And a character's complaint aims at the specific people involved, not a whole group,
+unless the group is the point.
+→ Drafting rule (collaborator prompt); Tier 4 line pass checks for insider lines.
+
 **Era-right names.** The author rejected a suggested name and asked for names that fit the
 character's birth year and place.
 → Same rule as the canon track's era decks: names follow the character's era.
@@ -88,6 +95,11 @@ reader would get, but then would make the connection later on."
 
 **Show the emotion before the scene ends.** "Maybe that's the cliffhanger."
 
+**Let them assume.** A character who answers with a quiet non-answer ("yeah") and lets
+everyone draw their own conclusion can land harder than the event spelled out on the page.
+What the others assume, and what the reader knows, carries the scene.
+→ Drafting rule (collaborator prompt).
+
 ## Endings
 
 **Open, not unfinished.**
@@ -143,6 +155,11 @@ effective character bible entry … edges and boundaries to check for drift."
 clipped and almost stereotypical." A planned arc that never reached the page is easy to
 miss when every part reads fine on its own.
 → After each act, check the outline's planned arcs against what the scenes actually do.
+
+**Settle ages and the timeline before writing backstory.** A backstory scene drafted
+before the ages and dates were locked had to be rebuilt to fit them once they were, and the
+rework cost more than settling them first would have.
+→ Stage 0.5, the hard facts; and before any new backstory scene mid-draft.
 
 ## What the AI side learned
 
