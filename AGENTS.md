@@ -29,6 +29,8 @@ templates/             # P-HEAD, A-GUARDRAILS, D-ERA, B-CHARACTER(-ERA),
 prompts/               # architect / drafter / auditor system prompts + research
 scripts/check_ids.py   # heuristic: draft names not present in bible IDs
 scripts/voice_check.py # heuristic: machine-prose tells in a scene
+tracks/                # two methods; see tracks/README.md
+  conversational/      # PROCESS, LESSONS, templates/, prompts/, scripts/apply_edits.py
 books/<slug>/
   bible/               # locked canon for this book
   manuscript/          # prose, only after a scene ID exists
@@ -57,6 +59,10 @@ Full steps in [`HOW-TO.md`](HOW-TO.md). The short version:
 5. Fill `VOICE` + `VOICE-FID` **in that book's diction** — never copy The Watch's FID lines
 
 ## Working modes
+
+Two tracks exist (`tracks/README.md`). The modes below are the canon track. A book on the
+conversational track follows `tracks/conversational/PROCESS.md` instead; the kit-vs-book
+rule and "plausible is not canon" hold on both.
 
 Pick one and say which you're in. System prompts are in `prompts/`:
 
