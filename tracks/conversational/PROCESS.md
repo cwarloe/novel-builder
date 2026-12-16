@@ -60,7 +60,8 @@ things that could have been settled here.
 2. **The hard facts.** A timeline with every main character's age at each key event, and
    any medical, legal or technical detail the story leans on, checked against a real
    source. Write them into the bible's Timeline and a **Facts checked** line. Anything the
-   author hasn't decided is `[UNKNOWN]` and goes on the questions list.
+   author hasn't decided is `[UNKNOWN]` and goes on the questions list. The same holds
+   mid-draft: settle ages and dates before writing any new backstory scene, not after.
 
 ## Stage 1 — Premise and voice calibration
 
@@ -173,7 +174,7 @@ document (template: [`EDITORIAL-REVIEW.md`](templates/EDITORIAL-REVIEW.md)):
 - **Tier 1, must fix** — broken rules, contradictions, factual errors.
 - **Tier 2, structural** — the big rewrites.
 - **Tier 3, character** — guardrail breaks.
-- **Tier 4, line pass** — tics, retired lines, speeches that read as written, repeated chapter endings.
+- **Tier 4, line pass** — tics, retired lines, speeches that read as written, repeated chapter endings, insider lines a first-time reader can't follow.
 - **Tier 5, length** — a cut table by part with word estimates.
 - **Decisions needed** — numbered, each with options and a recommendation.
 - **Recommended order of revision.**
