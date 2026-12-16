@@ -193,12 +193,20 @@ bible instead of being lost.
    ```bash
    python3 tracks/conversational/scripts/apply_edits.py books/<slug>/manuscript/manuscript.md \
        books/<slug>/revisions/edits-*.json --protect books/<slug>/revisions/protect.txt \
-       --out books/<slug>/manuscript/manuscript-trimmed.md
+       --out books/<slug>/revisions/story-economy-<date>/manuscript-trimmed.md
    ```
+
+   The trimmed file is a candidate. It stays in `revisions/` until the author accepts it.
 5. Deliver four files: the trimmed manuscript, a **Cut Summary** (words per part and the
    cut list in story order), **Kept On Purpose** (including anything restored), and
    **Story Bible Additions**. See [`STORY-ECONOMY.md`](templates/STORY-ECONOMY.md).
-6. The author reviews the cuts before the next tier starts.
+6. The author reviews the cuts and says which to restore.
+7. Make the accepted version canonical before any other work. Apply the accepted edits
+   (each names its part) to the `part-NN.md` files, or split the accepted manuscript back
+   into parts at the part headings. Rebuild `manuscript.md` from the parts and check that
+   it matches the accepted version word for word. Merge the Story Bible Additions into the
+   bible and log the pass in `decisions.md`. The next tier works from the part files,
+   never from a candidate in `revisions/`, so a later rebuild can't undo the cuts.
 
 ## Stage 13 — Round two
 
