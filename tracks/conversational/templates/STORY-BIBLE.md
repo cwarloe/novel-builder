@@ -30,6 +30,8 @@ what they hide, history that is decided (and marked offstage if it never goes on
 - object · first appearance · what it means · last appearance
 
 ## Timeline
+- every main character's age at each key event (set in Stage 0.5, before Part 1)
+- **Facts checked:** medical, legal or technical details the story leans on, each with its source
 - real calendar dates for every fixed event; check holidays and weekdays against the real calendar for the book's year
 
 ## Relationship timeline (locked)

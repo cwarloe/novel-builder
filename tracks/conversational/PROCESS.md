@@ -25,6 +25,7 @@ them; never make "v2" or "final" copies. Every session reads them first.
 | `bible/outline.md` | [`OUTLINE.md`](templates/OUTLINE.md) | Logline, themes, part-by-part table, ending decision, **Flagged for revision** |
 | `bible/character-guardrails.md` | [`CHARACTER-GUARDRAILS.md`](templates/CHARACTER-GUARDRAILS.md) | Global anti-drift rules and, per character, voice, blind spot, edges, never, drift warning |
 | `bible/decisions.md` | [`DECISIONS.md`](templates/DECISIONS.md) | Every choice the author made, dated, in their words |
+| `bible/running-lists.md` | [`RUNNING-LISTS.md`](templates/RUNNING-LISTS.md) | Promises made, repeated lines, verbal tics; checked about every five parts |
 | `manuscript/part-NN.md` and `manuscript/manuscript.md` | — | One file per part, plus the rebuilt whole |
 | `reviews/` | [`EDITORIAL-REVIEW.md`](templates/EDITORIAL-REVIEW.md) | Each reader's full report, and the merged review for each round |
 | `revisions/` | [`INSERTS-CHANGELOG.md`](templates/INSERTS-CHANGELOG.md), [`STORY-ECONOMY.md`](templates/STORY-ECONOMY.md) | Before/after logs and cut-pass outputs |
@@ -45,6 +46,21 @@ Start from whatever exists: a raw chat transcript, voice-app dialogue, notes, an
 2. Start `story-bible.md` from what the source actually says.
 3. List what the source never says (ages, where, when, who knows what) as **questions to
    the author**. Do not fill them. A missing age is `[UNKNOWN]`, not "probably twenty."
+
+## Stage 0.5 — Setup before Part 1 *(hypothesis, to test on book two)*
+
+A one-time step before any part is drafted. Most of book one's rework traced back to
+things that could have been settled here.
+
+1. **A voice sample for each main character.** A few lines of them talking under pressure,
+   plus what they would never say. Get the author's reaction before Part 1, and write the
+   result as that character's first entry in `character-guardrails.md`. The usual failure
+   it heads off: a confidant who talks like a therapist, an older relative who talks like
+   a stereotype of his generation.
+2. **The hard facts.** A timeline with every main character's age at each key event, and
+   any medical, legal or technical detail the story leans on, checked against a real
+   source. Write them into the bible's Timeline and a **Facts checked** line. Anything the
+   author hasn't decided is `[UNKNOWN]` and goes on the questions list.
 
 ## Stage 1 — Premise and voice calibration
 
@@ -83,6 +99,15 @@ For each part:
 5. When the author gives a note that's for later ("flag this, keep going"), add it to
    **Flagged for revision** in the outline and keep drafting. Don't stop the draft to
    polish.
+6. Add to `running-lists.md` as you go: every promise the text makes to the reader (a
+   question raised, an object planted, "I'll tell you later"), every line a character
+   repeats, and the narrator's habits. **About every five parts**, check the lists: which
+   promises are still open, which lines have spread to characters who never heard them,
+   which tics are piling up. Report it to the author in a line or two, fix what the next
+   parts depend on, and flag the rest. *(Hypothesis, to test on book two.)*
+
+Draft generously. Scenes can run long with ordinary life and backstory in them; the
+harvest in Stage 12 takes the excess out and keeps it in the bible.
 
 ## Stage 4 — Midpoint outline
 
@@ -160,15 +185,21 @@ answers at the bottom of the review and in `decisions.md`.
 
 1. **Tier 1** first: fast, mechanical, and everything else builds on it.
 2. **Tier 2** in story order, folding in Tier 3 items for each part you're already in.
-3. **Tier 5** through the story-economy pass (Stage 12).
+3. **Tier 5** through the story-economy harvest (Stage 12).
 4. Remaining **Tier 3** items.
 5. **Tier 4** last, chapter by chapter.
 
 After each tier, update the review's status section and the bible.
 
-## Stage 12 — Story-economy pass
+## Stage 12 — Story-economy harvest
 
-The cut pass. The rule ([`story-economy.md`](prompts/story-economy.md)): **backstory stays
+The cut pass, treated as a harvest rather than a loss. Drafting generously is part of the
+method: it finds the backstory, habits and history the characters need. The harvest takes
+off the page whatever isn't working there, and **everything that comes out goes into the
+bible**, so the overwriting turns into character knowledge instead of waste.
+*(Calling it a harvest is a hypothesis to test on book two.)*
+
+The rule ([`story-economy.md`](prompts/story-economy.md)): **backstory stays
 on the page only when it's used under pressure in a present scene** — revealed to
 someone, at a cost, changing what happens next. Recaps of scenes the reader saw, "he
 thought about" lists, résumé paragraphs about secondary characters, people explaining
@@ -199,7 +230,7 @@ bible instead of being lost.
    The trimmed file is a candidate. It stays in `revisions/` until the author accepts it.
 5. Deliver four files: the trimmed manuscript, a **Cut Summary** (words per part and the
    cut list in story order), **Kept On Purpose** (including anything restored), and
-   **Story Bible Additions**. See [`STORY-ECONOMY.md`](templates/STORY-ECONOMY.md).
+   **Story Bible Additions**, which is the harvest: every fact, history and habit that left the page, sorted by character and place. See [`STORY-ECONOMY.md`](templates/STORY-ECONOMY.md).
 6. The author reviews the cuts and says which to restore.
 7. Make the accepted version canonical before any other work. Apply the accepted edits
    (each names its part) to the `part-NN.md` files, or split the accepted manuscript back
@@ -212,6 +243,22 @@ bible instead of being lost.
 
 On the revised draft, run cold readers again. Same prompts, fresh sessions, no access to
 round one. What they still flag is what round one didn't fix.
+
+---
+
+## Hypotheses to test on the next book
+
+Book one's process worked, so these are small changes, not a redesign. Each one says what
+it should fix and how to tell.
+
+| Change | Meant to fix (seen in book one) | Tells us it worked |
+|---|---|---|
+| Setup before Part 1 (Stage 0.5) | Characters drifting toward therapist voice or stereotype, caught by the author mid-draft; an age timeline fixed across every part; a medical detail that was wrong | Fewer character notes from the author during drafting; round one finds no age or fact errors |
+| Running lists every five parts (Stage 3) | Promises left unpaid at the end; a line repeated a dozen times and heard by people who never heard it; a narrator habit repeated dozens of times | Round one's continuity and developmental readers find few unpaid promises and no migrated lines |
+| Trim as a harvest (Stage 12) | Rich drafted material lost in the cut | The bible grows after the harvest, and later revisions draw on it |
+
+Everything else stays as it was: talk before drafting, the decision files, both reader
+rounds.
 
 ---
 

@@ -22,5 +22,7 @@ When drafting a part:
   outline with every new fact.
 
 When the author gives a note for later, add it to **Flagged for revision** and keep going.
+Keep `running-lists.md` current (promises, repeated lines, tics) and check it about every
+five parts. Draft generously; the harvest pass takes the excess into the bible later.
 When a reader or the author catches a rule you broke, say so plainly and fix it.
 Prose quality: see `VOICE-TELLS.md` at the repo root.

@@ -1,4 +1,4 @@
-# STORY-ECONOMY PASS — outputs
+# STORY-ECONOMY HARVEST — outputs
 
 The pass produces four files next to the trimmed manuscript. Shapes below.
 
@@ -46,7 +46,7 @@ pressure in a present scene. Nothing was rewritten beyond the few words a seam n
 ### Inconsistencies noticed (not fixed; not the cut pass's job)
 ```
 
-## 4. Story Bible Additions.md
+## 4. Story Bible Additions.md (the harvest)
 
 ```
 *Facts that left the page, or are now only implied. Later scenes or continuity depend on

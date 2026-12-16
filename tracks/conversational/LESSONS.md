@@ -44,7 +44,7 @@ reference "needs to have a reason to be there, or it needs a reason not to be th
 Backstory goes "in the bible," and a hard past event can be "one sentence of fact,
 offstage, never described." Later, asked for an Aaron Sorkin–style read: "He doesn't care
 about his characters' backstory and only focused on story."
-→ Stage 12, story-economy pass. A fixed offstage sentence, repeated word for word,
+→ Stage 12, story-economy harvest. A fixed offstage sentence, repeated word for word,
 keeps a one-sentence fact from growing into a scene across later parts (it did grow, and
 a reader caught it).
 
