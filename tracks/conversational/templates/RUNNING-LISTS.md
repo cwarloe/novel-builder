@@ -31,10 +31,21 @@ Words, gestures and sentence habits that recur. Count them at each check.
 |---|---:|---:|---|
 | | | | |
 
+## Guardrail checklist
+
+Filled in at each check, one row per main character, against `character-guardrails.md`.
+Quote the line when something is flagged.
+
+| Character | Voice holds | Said a *Never* line? | Drift warning showing? | Quote and part, if flagged |
+|---|---|---|---|---|
+| | yes / no | no / yes | no / yes | |
+
 ## At each check
 
 - Promises open for more than about ten parts: pay off, flag, or confirm with the author.
 - Repeated lines that have spread: fix now if a coming part depends on it, otherwise flag.
 - Tics over their limit: flag for the line pass (Tier 4); fix now only if they're
   distracting in the parts being drafted.
+- Counts come from `scripts/count_repeats.py` (put the tics and repeated lines in a watch
+  file), not from memory.
 - Tell the author in a line or two, then keep drafting.
