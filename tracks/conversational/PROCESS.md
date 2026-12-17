@@ -17,19 +17,20 @@ the moment they're decided.
 ## The files
 
 Keep one folder per book, `books/<slug>/`, with these files at **fixed paths**. Overwrite
-them; never make "v2" or "final" copies. Every session reads them first.
+them; never make "v2" or "final" copies. Every session starts from `BRIEF.md`, then
+reads the files it points to.
 
 | File | Template | What it holds |
 |---|---|---|
 | `bible/story-bible.md` | [`STORY-BIBLE.md`](templates/STORY-BIBLE.md) | Premise, voice rules, characters, places, objects, timeline, content boundaries, decided backstory |
 | `bible/outline.md` | [`OUTLINE.md`](templates/OUTLINE.md) | Logline, themes, part-by-part table, ending decision, **Flagged for revision** |
 | `bible/character-guardrails.md` | [`CHARACTER-GUARDRAILS.md`](templates/CHARACTER-GUARDRAILS.md) | Global anti-drift rules and, per character, voice, blind spot, edges, never, drift warning |
-| `bible/decisions.md` | [`DECISIONS.md`](templates/DECISIONS.md) | Every choice the author made, dated, in their words |
+| `bible/decisions.md` | [`DECISIONS.md`](templates/DECISIONS.md) | Every choice the author made, dated, in their words; and, kept apart, the calls the AI made on its own for the author to confirm |
 | `bible/running-lists.md` | [`RUNNING-LISTS.md`](templates/RUNNING-LISTS.md) | Promises made, repeated lines, verbal tics; checked about every five parts |
 | `manuscript/part-NN.md` and `manuscript/manuscript.md` | — | One file per part, plus the rebuilt whole |
 | `reviews/` | [`EDITORIAL-REVIEW.md`](templates/EDITORIAL-REVIEW.md) | Each reader's full report, and the merged review for each round |
 | `revisions/` | [`INSERTS-CHANGELOG.md`](templates/INSERTS-CHANGELOG.md), [`STORY-ECONOMY.md`](templates/STORY-ECONOMY.md) | Before/after logs and cut-pass outputs |
-| `STATUS.md` | — | One line: where the book is and what's next |
+| `BRIEF.md` | [`BRIEF.md`](templates/BRIEF.md) | One page every session starts from: where the book is, what's next, recent decisions, open questions |
 
 If your AI can't write into the place the files live (for example a chat project with
 read-only knowledge files), have it produce the updated file whole and re-upload it.
@@ -62,6 +63,9 @@ things that could have been settled here.
    source. Write them into the bible's Timeline and a **Facts checked** line. Anything the
    author hasn't decided is `[UNKNOWN]` and goes on the questions list. The same holds
    mid-draft: settle ages and dates before writing any new backstory scene, not after.
+3. **The target length.** Set the finished book's length with the author (for example
+   90–95k words) and write it in the outline's status line. It's the target after the
+   harvest, not a cap on the draft: the draft is expected to run long.
 
 ## Stage 1 — Premise and voice calibration
 
@@ -106,6 +110,27 @@ For each part:
    promises are still open, which lines have spread to characters who never heard them,
    which tics are piling up. Report it to the author in a line or two, fix what the next
    parts depend on, and flag the rest. *(Hypothesis, to test on book two.)*
+   Count with [`scripts/count_repeats.py`](scripts/count_repeats.py), not from memory.
+   At the same check, fill in the **guardrail checklist** in `running-lists.md` for each
+   main character, so the author can see it rather than trust a silent self-check.
+7. Log every call you make without the author (a name, a small fact, a choice between
+   two readings) in the **AI's calls** section of `decisions.md`, so the author can
+   confirm or overturn it. Never mix it with the author's own decisions.
+
+### At each act break *(hypothesis, to test on book two)*
+
+The scene-by-scene checks can't see drift across a whole act. At each act break, read the
+act's outline rows and answer in a few lines to the author:
+
+- **Who carries the argument?** Are the leads the ones arguing the book's question, or
+  have secondary characters started arguing it for them?
+- **Who decides?** Are the leads still making the choices that move the story, or are
+  things being decided for them?
+- **Against the decisions file:** anything that looks like drift but matches a decision in
+  `decisions.md` (something withheld on purpose, a slow arc the author chose) is not
+  drift. Say so, and leave it.
+
+Fix in the next act what the author agrees with; flag the rest for revision.
 
 Draft generously. Scenes can run long with ordinary life and backstory in them; the
 harvest in Stage 12 takes the excess out and keeps it in the bible.
@@ -115,7 +140,9 @@ harvest in Stage 12 takes the excess out and keeps it in the bible.
 Around the middle, write a synopsis and chapter outline in the form an agent or editor
 would expect: logline, premise, themes, a table of parts with one-line summaries, and the
 projected remaining parts. Decide the **ending type** with the author (open, closed,
-ambiguous) and write it down. This is the document the rest of the draft is checked
+ambiguous) and the **final image**: what the reader sees last, and what is kept from the
+reader on purpose. Write both down, so a later reader who wants the hidden thing shown
+is checked against the author's choice. This is the document the rest of the draft is checked
 against.
 
 ## Stage 5 — Mid-draft editorial review
@@ -167,8 +194,9 @@ see each other's reports. Report each one to the author as it lands, in a line o
 
 ## Stage 10 — The tiered editorial review
 
-Merge the four reports with [`editorial-merge.md`](prompts/editorial-merge.md) into one
-document (template: [`EDITORIAL-REVIEW.md`](templates/EDITORIAL-REVIEW.md)):
+Merge the four reports with [`editorial-merge.md`](prompts/editorial-merge.md) in a
+**fresh session** that didn't draft the book, so the drafter isn't grading its own work.
+The result is one document (template: [`EDITORIAL-REVIEW.md`](templates/EDITORIAL-REVIEW.md)):
 
 - **What's working** — so revision doesn't break it.
 - **Tier 1, must fix** — broken rules, contradictions, factual errors.
@@ -257,9 +285,12 @@ it should fix and how to tell.
 | Setup before Part 1 (Stage 0.5) | Characters drifting toward therapist voice or stereotype, caught by the author mid-draft; an age timeline fixed across every part; a medical detail that was wrong | Fewer character notes from the author during drafting; round one finds no age or fact errors |
 | Running lists every five parts (Stage 3) | Promises left unpaid at the end; a line repeated a dozen times and heard by people who never heard it; a narrator habit repeated dozens of times | Round one's continuity and developmental readers find few unpaid promises and no migrated lines |
 | Trim as a harvest (Stage 12) | Rich drafted material lost in the cut | The bible grows after the harvest, and later revisions draw on it |
+| Act-break check (Stage 3) | Secondary characters arguing the leads' question for them across most of an act, which all four round-two readers caught only at the end | Round two finds no act where the leads stop carrying the argument |
+| Fresh-session merge and visible guardrail checklist (Stages 3, 10) | The drafter checking its own work silently, and drift the author had to catch | Character drift shows up on the checklist before the author has to point it out |
+| Final image, target length, one-page brief, AI's calls log, counts by script | A hidden ending read as a mistake; length decided late; sessions re-reading everything; the AI's small calls mixed with the author's; tic counts from memory | Fewer readers flag author choices as errors; fewer questions at the start of each session |
 
-Everything else stays as it was: talk before drafting, the decision files, both reader
-rounds.
+Everything else stays as it was: talk before drafting, the author's decision file, both
+reader rounds.
 
 ---
 

@@ -1,6 +1,9 @@
 # Editorial merge
 
-Input: the readers' full reports for one round, plus `decisions.md`.
+Run this in a fresh session that didn't draft the book.
+
+Input: the readers' full reports for one round, plus `decisions.md` and the outline's
+ending section (final image, what's kept from the reader on purpose).
 Output: one merged review using `templates/EDITORIAL-REVIEW.md`.
 
 1. Read every report in full.
@@ -13,8 +16,8 @@ Output: one merged review using `templates/EDITORIAL-REVIEW.md`.
    - **Tier 4:** line pass.
    - **Tier 5:** length, as one cut table.
 4. Give each item one concrete fix. Where readers disagree, give both and recommend one.
-5. Anything that would undo a protected decision goes under **Decisions needed**, not into
-   a tier.
+5. Anything that would undo a protected decision, or show what the ending keeps from the
+   reader on purpose, goes under **Decisions needed**, not into a tier.
 6. Turn every open choice into a numbered decision with options and a recommendation. Keep
    the list short; decide the small things yourself and say so.
 7. List **what's working** so revision protects it.
