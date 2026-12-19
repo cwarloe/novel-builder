@@ -29,6 +29,7 @@ templates/             # P-HEAD, A-GUARDRAILS, D-ERA, B-CHARACTER(-ERA),
 prompts/               # architect / drafter / auditor system prompts + research
 scripts/check_ids.py   # heuristic: draft names not present in bible IDs
 scripts/voice_check.py # heuristic: machine-prose tells in a scene
+scripts/bbp_outline.py # builds bible/bbp-story-outline.html + a linked reading copy
 tracks/                # two methods; see tracks/README.md
   conversational/      # PROCESS, LESSONS, templates/, prompts/, scripts/apply_edits.py
 books/<slug>/

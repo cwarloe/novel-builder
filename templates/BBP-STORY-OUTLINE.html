@@ -1,126 +1,120 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<!--
+BBP story outline: empty 3-3-3 skeleton.
+
+This page is what scripts/bbp_outline.py writes for templates/bbp-outline.md before any
+chapter is placed. The recommended route is to keep the outline as text and rebuild the page:
+
+  cp templates/bbp-outline.md books/<slug>/bible/bbp-outline.md
+  python3 scripts/bbp_outline.py books/<slug>
+
+That writes books/<slug>/bible/bbp-story-outline.html (this layout, filled in) and
+bible/bbp-reading-copy.html (the manuscript with an anchor on every chapter and scene),
+recounts words per act, and warns about anything not placed or not 3-3-3.
+You can also copy this file and edit it by hand; the counts then won't update themselves.
+See docs/bbp-story-outline.md.
+-->
+<html>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BBP story outline — [Working title]</title>
-  <style>
-    body { max-width: 78rem; margin: auto; padding: 1.25rem; color: #17334a; background: #fafcff; font: 1rem/1.5 system-ui, sans-serif; }
-    h1, h2 { line-height: 1.2; }
-    h2 { margin-top: 2rem; }
-    h3 { margin-top: 1.5rem; }
-    .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; background: white; }
-    th, td { padding: .6rem; border: 1px solid #aec2d1; text-align: left; vertical-align: top; }
-    thead th { background: #e5eff8; }
-    caption { text-align: left; font-weight: 650; padding-block: .4rem; }
-    td p, td ol { margin: .35rem 0; }
-    .chapters { min-width: 42rem; }
-    .drafted { background: #eef6ff; }
-    .approved { background: #edf7f0; }
-    .proposed { background: #fff3df; }
-    .transition { padding-left: .75rem; border-left: .25rem solid #597f9e; }
-    .meta { color: #394e61; }
-    dt { font-weight: 650; }
-    dd { margin: 0 0 .5rem; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBP Outline - [Working title]</title>
+<meta name="claude:search" content="A Beyond Bullet Points story outline for a novel, laid out three by three by three in one nested table: three acts as key ideas, three sequences in each as explanations, three beats in each as details, and a contents column listing the chapters and scenes that carry each beat, linked into a reading copy of the manuscript. Proposed chapters sit in place; blue printable table styling.">
+<style>
+[data-theme] { --paper:#ffffff; --ink:#1b1b1b; --on-accent:#ffffff; --font-print:Arial,sans-serif;
+  --accent:#1f5f9e; --accent-mid:#bcd4ec; --accent-soft:#dce9f6; --accent-faint:#eef4fa; --accent-ink:#12365c; --line:#8fb0d1; }
+body { font-family:var(--font-print); margin:20px; background:var(--paper); color:var(--ink);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+h1, h2 { color:var(--accent-ink); }
+h3 { font-weight:normal; }
+.bbp-table { width:100%; border-collapse:collapse; border:2px solid var(--accent); margin-bottom:20px; table-layout:fixed; }
+.bbp-table td { border:1px solid var(--line); padding:10px 12px; vertical-align:top; font-size:11pt; }
+.section-header { background:var(--accent-soft); color:var(--accent-ink); font-weight:bold; text-align:center; }
+.act-header { background:var(--accent); color:var(--on-accent); font-weight:bold; font-size:12pt; text-align:center; }
+.key-idea-cell { background:var(--accent-mid); color:var(--accent-ink); font-weight:bold; vertical-align:middle; }
+.explanation-cell { background:var(--accent-faint); vertical-align:middle; }
+.transition-cell { background:var(--paper); }
+.footer-text { font-size:10pt; font-style:italic; text-align:center; }
+.label { display:block; font-size:9pt; font-weight:normal; text-transform:uppercase; color:var(--accent); margin-bottom:4px; }
+.meta { display:block; font-size:9pt; font-weight:normal; color:#555; margin-top:6px; }
+.draft { font-size:8pt; font-weight:bold; color:#fff; background:#b45309; padding:1px 4px; border-radius:3px; }
+.contents ol { margin:4px 0 8px 0; padding-left:22px; font-size:10pt; }
+.contents li { margin-bottom:3px; }
+.contents a { color:var(--accent-ink); }
+.chap { font-size:10pt; margin:6px 0 0; }
+.pov { font-size:8pt; font-weight:bold; padding:0 4px; border-radius:3px; margin-right:3px; background:var(--accent-mid); color:var(--accent-ink); }
+.pov-2 { background:#f1e3c4; color:#5a3d07; }
+.pov-3 { background:#e0d4ee; color:#3a2266; }
+.pov-4 { background:#d9eedd; color:#17482c; }
+.ln { color:#777; font-size:9pt; }
+.prop { margin:6px 0; padding:6px 8px; font-size:9.5pt; background:#fdf3ea; border-left:3px dashed #c25e12; color:#6b3207; }
+.balance { width:100%; border-collapse:collapse; margin:6px 0 4px; font-size:10pt; }
+.balance td, .balance th { border:1px solid var(--line); padding:5px 8px; text-align:left; }
+.balance th { background:var(--accent-soft); color:var(--accent-ink); }
+.bar { height:12px; display:flex; background:#fff; border:1px solid var(--line); }
+.bar span { display:block; height:100%; } .bar .d { background:var(--accent); } .bar .p { background:#e0b48a; }
+td:target { box-shadow: inset 0 0 0 3px #c25e12; }
+</style>
 </head>
-<body>
-<main>
-  <h1>BBP story outline — [Working title]</h1>
-  <p>[Audience] · [Beginning / Midpoint / End] · Updated [date]</p>
-  <p class="meta">Manuscript [revision or no draft yet] · Sources [bible, decisions, reviews] · Target [words or unknown]</p>
-
-  <h2>Balance by act</h2>
-  <p>Scenario [list optional proposal IDs included]. Counting method [method]. Mark totals partial if an included estimate is unknown.</p>
-  <div class="table-wrap">
-    <table>
-      <caption>Current manuscript and projected length</caption>
-      <thead>
-        <tr><th scope="col">Act</th><th scope="col">Chapters drafted / committed / scenario</th><th scope="col">Drafted words</th><th scope="col">Approved estimate</th><th scope="col">Optional estimate included</th><th scope="col">Committed total</th><th scope="col">Scenario total</th><th scope="col">Scenario share</th></tr>
-      </thead>
-      <tbody>
-        <!-- Copy the act row for each act. Committed and scenario counts include earlier states. -->
-        <tr><th scope="row">[Act]</th><td>[D / C / S]</td><td>[actual]</td><td>[estimate]</td><td>[estimate]</td><td>[D + approved]</td><td>[C + selected options]</td><td>[act / book]</td></tr>
-      </tbody>
-      <tfoot>
-        <tr><th scope="row">Whole book</th><td>[totals]</td><td>[sum]</td><td>[sum]</td><td>[sum]</td><td>[sum]</td><td>[sum]</td><td>[100% when known]</td></tr>
-      </tfoot>
-    </table>
-  </div>
-
-  <h2>Setup</h2>
-  <dl>
-    <dt>Setting</dt><dd>[Where and when]</dd>
-    <dt>Perspective</dt><dd>[POV plan and lead characters]</dd>
-    <dt>Point A</dt><dd>[Where the leads start and what they want]</dd>
-    <dt>Call to action</dt><dd>[What puts change in motion]</dd>
-    <dt>Point B</dt><dd>[Intended end state and author decision, option, or unknown]</dd>
-  </dl>
-  <p class="transition"><strong>Into Act 1.</strong> [Opening action that sets the story in motion]</p>
-
-  <!-- Copy this act section for each act. Copy a sequence heading and table together. -->
-  <section>
-    <h2>Act [number] — [Key idea]</h2>
-    <p>[What changes for the leads across this act]</p>
-    <h3>Sequence [number] — [Explanation]</h3>
-    <p>[How the choices and consequences connect in this sequence]</p>
-    <div class="table-wrap">
-      <table class="chapters">
-        <caption>Chapters and scene evidence in story order</caption>
-        <thead>
-          <tr><th scope="col">Order / reference</th><th scope="col">Chapter and status</th><th scope="col">Story time, place, POV, length</th><th scope="col">Contents or proposed change</th></tr>
-        </thead>
-        <tbody>
-          <!-- Use these row patterns as needed. Duplicate, reorder, or remove the placeholder rows. -->
-          <tr class="drafted">
-            <td>[Projected no.] / [Manuscript ref]</td>
-            <th scope="row">[Title]<br>Drafted</th>
-            <td>[Date · place · POV · actual words]</td>
-            <td>
-              <p>[What changes in the chapter]</p>
-              <ol><li>[Scene ID or opening words · POV · actual words]</li></ol>
-            </td>
-          </tr>
-          <tr class="approved">
-            <td>[Projected no.] / [Proposal ID]</td>
-            <th scope="row">[Title]<br>Approved, unwritten</th>
-            <td>[Date · place · POV · estimated words]</td>
-            <td>[Approved change · dependencies · decision reference]</td>
-          </tr>
-          <tr class="proposed">
-            <td>[Proposed position] / [Proposal ID]</td>
-            <th scope="row">[Title]<br>Proposed</th>
-            <td>[Date · place · POV · estimated words]</td>
-            <td>[Revision purpose · setup/payoff · alternatives · review references and votes, if used]</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="transition"><strong>Act handoff.</strong> [What changes, who causes it, and what the next act or resolution inherits]</p>
-  </section>
-
-  <h2>Resolution</h2>
-  <div class="table-wrap">
-    <table>
-      <caption>Opening promises and their outcomes</caption>
-      <thead>
-        <tr><th scope="col">Challenge</th><th scope="col">Action</th><th scope="col">Outcome or intentional open thread</th></tr>
-      </thead>
-      <tbody>
-        <tr><th scope="row">[Question or promise]</th><td>[Who makes what choice, and where]</td><td>[Payoff or author decision reference]</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p><strong>Final image:</strong> [What the reader sees last, plus any intentional withholding]</p>
-
-  <h2>Checkpoint and handoff</h2>
-  <ul>
-    <li>[What changed since the previous checkpoint, with source references]</li>
-    <li>[Possible drift, missing setup, or an unresolved author decision]</li>
-    <li>[Next action and what it depends on]</li>
-  </ul>
-</main>
-<footer><p>Adapted for fiction from Cliff Atkinson’s Beyond Bullet Points story template.</p></footer>
+<body data-theme="blue">
+<h1>Beyond Bullet Points Outline</h1>
+<h2>[Working title]: [Place, years]</h2>
+<h3>Audience: [UNKNOWN] Who is this book for?</h3>
+<table class="bbp-table"><colgroup><col style="width:16%"><col style="width:18%"><col style="width:27%"><col style="width:39%"></colgroup>
+<tr><td colspan="4" class="section-header">TITLE</td></tr>
+<tr><td colspan="4"><strong>[Working title]</strong><br>[Place, years]</td></tr>
+<tr><td colspan="4" class="section-header">BALANCE BY ACT</td></tr>
+<tr><td colspan="4"><table class="balance"><tr><th>Act</th><th>Drafted words</th><th>Share now</th><th>Proposals (est.)</th><th>If all added</th><th>Share then</th><th style="width:28%">Drafted / proposed</th></tr><tr><td>Act 1</td><td>0</td><td>0%</td><td>0</td><td>0</td><td>0%</td><td><div class="bar"><span class="d" style="width:0.0%"></span><span class="p" style="width:0.0%"></span></div></td></tr><tr><td>Act 2</td><td>0</td><td>0%</td><td>0</td><td>0</td><td>0%</td><td><div class="bar"><span class="d" style="width:0.0%"></span><span class="p" style="width:0.0%"></span></div></td></tr><tr><td>Act 3</td><td>0</td><td>0%</td><td>0</td><td>0</td><td>0%</td><td><div class="bar"><span class="d" style="width:0.0%"></span><span class="p" style="width:0.0%"></span></div></td></tr><tr><th>Book</th><th>0</th><th>100%</th><th>0</th><th>0</th><th>100%</th><th></th></tr></table><span class="meta">0 chapters drafted · 0 scenes · 1 proposals not yet drafted (A) · words counted per scene, headings and date lines excluded</span></td></tr>
+<tr><td colspan="4" class="act-header">THE SETUP</td></tr>
+<tr><td colspan="2" class="section-header">Setting</td><td colspan="2" class="section-header">Perspective</td></tr>
+<tr><td colspan="2">[Where and when]</td><td colspan="2">[POV plan and lead characters]</td></tr>
+<tr><td colspan="1" class="section-header">Point A (Where they start)</td><td colspan="2" class="section-header">Call to Action (How they get from A to B)</td><td class="section-header">Point B (Where they end)</td></tr>
+<tr><td>[Where the leads start and what they want]</td><td colspan="2">[What puts change in motion]</td><td>[Intended end state; cite the author&#x27;s decision, or mark <span class="draft">OPTION</span> or [UNKNOWN]]</td></tr>
+<tr><td colspan="4" class="transition-cell"><span class="label">Transition 1</span>[Opening action that sets the story in motion]</td></tr>
+<tr><td colspan="4" class="act-header">ACT 1 (no chapters placed yet)</td></tr>
+<tr><td class="section-header">Key Idea (Act)</td><td class="section-header">Explanation (Sequence)</td><td class="section-header">Detail (Beat)</td><td class="section-header">Contents (Chapters and scenes)</td></tr>
+<tr><td rowspan="9" class="key-idea-cell"><span class="label">Key Idea 1</span>[Key idea: what changes for the leads across this act]<span class="meta">3 sequences · 9 beats · 0 words (0%)</span></td><td rowspan="3" class="explanation-cell"><span class="label">Explanation 1.1</span><strong>[Sequence 1.1]:</strong> [How the choices and consequences connect]<span class="meta">0 words</span></td><td id="beat-1-1-1"><span class="label">Detail 1.1.1</span><strong>[Beat 1.1.1]</strong><br>[What changes here]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-1-2"><span class="label">Detail 1.1.2</span><strong>[Beat 1.1.2]</strong><br>[What changes here]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-1-3"><span class="label">Detail 1.1.3</span><strong>[Beat 1.1.3]</strong><br>[What changes here]<span class="meta"></span></td><td class="contents"><div class="prop"><strong>Proposed A: [Title]</strong> ([Story time] · [POV] · no estimate yet)<br>[Purpose, what it sets up or pays off, review evidence and votes, decision state]</div></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 1.2</span><strong>[Sequence 1.2]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-1-2-1"><span class="label">Detail 1.2.1</span><strong>[Beat 1.2.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-2-2"><span class="label">Detail 1.2.2</span><strong>[Beat 1.2.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-2-3"><span class="label">Detail 1.2.3</span><strong>[Beat 1.2.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 1.3</span><strong>[Sequence 1.3]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-1-3-1"><span class="label">Detail 1.3.1</span><strong>[Beat 1.3.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-3-2"><span class="label">Detail 1.3.2</span><strong>[Beat 1.3.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-1-3-3"><span class="label">Detail 1.3.3</span><strong>[Beat 1.3.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td colspan="4" class="transition-cell"><span class="label">Transition 2</span>[What changes, who causes it, and what Act 2 inherits]</td></tr>
+<tr><td colspan="4" class="act-header">ACT 2 (no chapters placed yet)</td></tr>
+<tr><td class="section-header">Key Idea (Act)</td><td class="section-header">Explanation (Sequence)</td><td class="section-header">Detail (Beat)</td><td class="section-header">Contents (Chapters and scenes)</td></tr>
+<tr><td rowspan="9" class="key-idea-cell"><span class="label">Key Idea 2</span>[Key idea]<span class="meta">3 sequences · 9 beats · 0 words (0%)</span></td><td rowspan="3" class="explanation-cell"><span class="label">Explanation 2.1</span><strong>[Sequence 2.1]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-2-1-1"><span class="label">Detail 2.1.1</span><strong>[Beat 2.1.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-1-2"><span class="label">Detail 2.1.2</span><strong>[Beat 2.1.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-1-3"><span class="label">Detail 2.1.3</span><strong>[Beat 2.1.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 2.2</span><strong>[Sequence 2.2]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-2-2-1"><span class="label">Detail 2.2.1</span><strong>[Beat 2.2.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-2-2"><span class="label">Detail 2.2.2</span><strong>[Beat 2.2.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-2-3"><span class="label">Detail 2.2.3</span><strong>[Beat 2.2.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 2.3</span><strong>[Sequence 2.3]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-2-3-1"><span class="label">Detail 2.3.1</span><strong>[Beat 2.3.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-3-2"><span class="label">Detail 2.3.2</span><strong>[Beat 2.3.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-2-3-3"><span class="label">Detail 2.3.3</span><strong>[Beat 2.3.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td colspan="4" class="transition-cell"><span class="label">Transition 3</span>[Into Act 3]</td></tr>
+<tr><td colspan="4" class="act-header">ACT 3 (no chapters placed yet)</td></tr>
+<tr><td class="section-header">Key Idea (Act)</td><td class="section-header">Explanation (Sequence)</td><td class="section-header">Detail (Beat)</td><td class="section-header">Contents (Chapters and scenes)</td></tr>
+<tr><td rowspan="9" class="key-idea-cell"><span class="label">Key Idea 3</span>[Key idea]<span class="meta">3 sequences · 9 beats · 0 words (0%)</span></td><td rowspan="3" class="explanation-cell"><span class="label">Explanation 3.1</span><strong>[Sequence 3.1]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-3-1-1"><span class="label">Detail 3.1.1</span><strong>[Beat 3.1.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-1-2"><span class="label">Detail 3.1.2</span><strong>[Beat 3.1.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-1-3"><span class="label">Detail 3.1.3</span><strong>[Beat 3.1.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 3.2</span><strong>[Sequence 3.2]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-3-2-1"><span class="label">Detail 3.2.1</span><strong>[Beat 3.2.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-2-2"><span class="label">Detail 3.2.2</span><strong>[Beat 3.2.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-2-3"><span class="label">Detail 3.2.3</span><strong>[Beat 3.2.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td rowspan="3" class="explanation-cell"><span class="label">Explanation 3.3</span><strong>[Sequence 3.3]:</strong> [One line]<span class="meta">0 words</span></td><td id="beat-3-3-1"><span class="label">Detail 3.3.1</span><strong>[Beat 3.3.1]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-3-2"><span class="label">Detail 3.3.2</span><strong>[Beat 3.3.2]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td id="beat-3-3-3"><span class="label">Detail 3.3.3</span><strong>[Beat 3.3.3]</strong><br>[One line]<span class="meta"></span></td><td class="contents"></td></tr>
+<tr><td colspan="4" class="transition-cell"><span class="label">Transition 4</span>[Into the resolution]</td></tr>
+<tr><td colspan="4" class="act-header">THE RESOLUTION</td></tr>
+<tr><td colspan="1" class="section-header">Challenge (The questions)</td><td colspan="2" class="section-header">Action (What they choose)</td><td class="section-header">Outcome (Where they land)</td></tr>
+<tr><td>• [Question or promise]<br>• [Another]</td><td colspan="2">• [Who makes what choice, and where]<br>• [Another]</td><td>• [Payoff, or an author decision to leave it open]<br>• [Another]</td></tr>
+<tr><td colspan="4" class="section-header">FINAL IMAGE</td></tr>
+<tr><td colspan="4">[What the reader sees last, and anything withheld on purpose]</td></tr>
+<tr><td colspan="4" class="section-header">CHECKPOINT AND HANDOFF</td></tr>
+<tr><td colspan="4"><ul><li>[What changed since the last checkpoint, with sources]</li><li>[Possible drift or an open author decision]</li><li>[Next action and what it depends on]</li></ul></td></tr>
+<tr><td colspan="4" class="footer-text">Based on the Beyond Bullet Points story template by Cliff Atkinson<br>[Working title]: [Place, years] · 0 words · 0 chapters · 3 acts, 9 sequences, 27 beats</td></tr>
+</table>
 </body>
 </html>
