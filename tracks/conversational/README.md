@@ -5,6 +5,7 @@ parallel cold readers merged into one tiered review. A parallel method to the ca
 see [`../README.md`](../README.md) for when to use which.
 
 - [`PROCESS.md`](PROCESS.md) — the stages, in order
+- [BBP story outline](../../docs/bbp-story-outline.md) — shared story map for setup, midpoint, and final reconciliation
 - [`LESSONS.md`](LESSONS.md) — what the first book taught, in the author's words
 - [`templates/`](templates/) — one-page brief, story bible, outline, character guardrails, decisions, running lists, editorial review, front-inserts changelog, story-economy harvest outputs
 - [`prompts/`](prompts/) — collaborator, five cold readers (agent, developmental, character, continuity, sensitivity), editorial merge, story-economy harvest
@@ -13,6 +14,7 @@ see [`../README.md`](../README.md) for when to use which.
 
 Start a book: make `books/<slug>/bible/`, copy the five bible templates
 (`STORY-BIBLE`, `OUTLINE`, `CHARACTER-GUARDRAILS`, `DECISIONS`, `RUNNING-LISTS`) into it,
+copy the [BBP template](../../templates/BBP-STORY-OUTLINE.html) to `bible/bbp-story-outline.html`,
 copy `BRIEF.md` to the book's folder,
 and begin at Stage 0 of `PROCESS.md`. The changes marked *hypothesis* in `PROCESS.md` are
 untested; see its last section.

@@ -4,6 +4,7 @@ Human-locked canon kit for LLM-assisted fiction. Not a novel generator.
 
 - `KERNEL.md` — policy (no story facts)
 - `HOW-TO.md` — start a book from templates
+- [BBP story outline](docs/bbp-story-outline.md) — build a shared outline and check for drift at the beginning, middle, and end
 - `STATUS.md` — kit status (pilot vs portable)
 - `templates/` `prompts/` — reusable
 - `books/<slug>/` — one story each

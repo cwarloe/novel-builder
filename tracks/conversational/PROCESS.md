@@ -23,6 +23,7 @@ reads the files it points to.
 | File | Template | What it holds |
 |---|---|---|
 | `bible/story-bible.md` | [`STORY-BIBLE.md`](templates/STORY-BIBLE.md) | Premise, voice rules, characters, places, objects, timeline, content boundaries, decided backstory |
+| `bible/bbp-story-outline.html` | [BBP template](../../templates/BBP-STORY-OUTLINE.html) | Shared act, sequence, chapter, and scene map. Draft status, proposals, and length by act. See the [construction and checkpoint guide](../../docs/bbp-story-outline.md). |
 | `bible/outline.md` | [`OUTLINE.md`](templates/OUTLINE.md) | Logline, themes, part-by-part table, ending decision, **Flagged for revision** |
 | `bible/character-guardrails.md` | [`CHARACTER-GUARDRAILS.md`](templates/CHARACTER-GUARDRAILS.md) | Global anti-drift rules and, per character, voice, blind spot, edges, never, drift warning |
 | `bible/decisions.md` | [`DECISIONS.md`](templates/DECISIONS.md) | Every choice the author made, dated, in their words; and, kept apart, the calls the AI made on its own for the author to confirm |
@@ -67,6 +68,11 @@ things that could have been settled here.
    90–95k words) and write it in the outline's status line. It's the target after the
    harvest, not a cap on the draft: the draft is expected to run long.
 
+4. **The beginning BBP checkpoint.** Start `bible/bbp-story-outline.html` with the story
+   promise, each lead’s starting point, the intended end, and the act jobs you can
+   identify. Mark tentative beats and unknowns. Record the target and the decisions
+   Part 1 depends on. Update the setup when the author agrees on the premise in Stage 1.
+
 ## Stage 1 — Premise and voice calibration
 
 1. Agree on the premise, logline and the one thing the book is *not* about. Write both
@@ -100,7 +106,8 @@ For each part:
    things in the same room.
 3. Deliver the part as its own file and rebuild `manuscript.md`.
 4. Update the bible with every new fact the part created (names, dates, objects, who
-   knows what). Update the outline row.
+   knows what). Update the outline row and the BBP chapter and scene entries from the
+   accepted draft.
 5. When the author gives a note that's for later ("flag this, keep going"), add it to
    **Flagged for revision** in the outline and keep drafting. Don't stop the draft to
    polish.
@@ -120,7 +127,8 @@ For each part:
 ### At each act break *(hypothesis, to test on book two)*
 
 The scene-by-scene checks can't see drift across a whole act. At each act break, read the
-act's outline rows and answer in a few lines to the author:
+act's BBP rows and transition against the previous checkpoint and answer in a few lines
+to the author:
 
 - **Who carries the argument?** Are the leads the ones arguing the book's question, or
   have secondary characters started arguing it for them?
@@ -137,13 +145,18 @@ harvest in Stage 12 takes the excess out and keeps it in the bible.
 
 ## Stage 4 — Midpoint outline
 
+Run the midpoint BBP checkpoint against the current manuscript and the opening baseline.
+Refresh the scene inventory, identify drift and approved departures, and place options for
+the back half in story order. Review unresolved setups, POV and agency, and projected act
+length. Record which choices the author needs to make before dependent scenes are drafted.
+
 Around the middle, write a synopsis and chapter outline in the form an agent or editor
 would expect: logline, premise, themes, a table of parts with one-line summaries, and the
 projected remaining parts. Decide the **ending type** with the author (open, closed,
 ambiguous) and the **final image**: what the reader sees last, and what is kept from the
 reader on purpose. Write both down, so a later reader who wants the hidden thing shown
-is checked against the author's choice. This is the document the rest of the draft is checked
-against.
+is checked against the author's choice. Use the BBP chapter inventory to prepare the
+synopsis and check the rest of the draft against the author’s recorded decisions.
 
 ## Stage 5 — Mid-draft editorial review
 
@@ -218,7 +231,8 @@ answers at the bottom of the review and in `decisions.md`.
 4. Remaining **Tier 3** items.
 5. **Tier 4** last, chapter by chapter.
 
-After each tier, update the review's status section and the bible.
+After each tier, update the review's status section and the bible. Refresh chapter order,
+scene evidence, and counts in the BBP outline after accepted structural changes.
 
 ## Stage 12 — Story-economy harvest
 
@@ -272,6 +286,12 @@ bible instead of being lost.
 
 On the revised draft, run cold readers again. Same prompts, fresh sessions, no access to
 round one. What they still flag is what round one didn't fix.
+
+After the last accepted revision, run the final BBP checkpoint. Tie the outline to the
+accepted manuscript revision, reconcile chapter order, POV, timeline, and measured word
+counts, and trace the opening promises through the ending. Record the author’s decisions
+on deliberately open threads and remaining proposals. Link the verified outline from
+`BRIEF.md` for the final handoff.
 
 ---
 

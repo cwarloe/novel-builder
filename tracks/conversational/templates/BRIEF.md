@@ -20,5 +20,5 @@ files they came from.*
 - the character drift or tic the last check flagged, and the act-break note, if any
 
 ## Files
-`bible/story-bible.md` · `bible/outline.md` · `bible/character-guardrails.md` ·
+`bible/story-bible.md` · `bible/bbp-story-outline.html` · `bible/outline.md` · `bible/character-guardrails.md` ·
 `bible/decisions.md` · `bible/running-lists.md` · `manuscript/` · `reviews/` · `revisions/`

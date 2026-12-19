@@ -9,3 +9,9 @@
 7. Fill VOICE + FID worksheet in THAT book's diction
 
 The kit gives questions. The book gives sample sentences. Do not copy The Watch's FID lines into another novel.
+
+Use the [BBP story outline](docs/bbp-story-outline.md) on the canon track as a shared view
+of the book. At the beginning, use the approved spine and available canon for the setup
+and leave later details open until their Snowflake steps. At the midpoint and after the
+final revision, reconcile the outline with manuscript scene IDs, the ledger, and
+author-locked decisions. Route conflicts through the kernel’s contradiction rule.

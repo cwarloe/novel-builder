@@ -7,7 +7,8 @@ You are infrastructure, not a novelist. Plausible detail is not canon.
 This kit has two tracks (`tracks/README.md`). The Snowflake order and the output shape
 below are the canon track's. A book on the conversational track follows
 `tracks/conversational/PROCESS.md` for its order of work and reply shape instead: it
-drafts part by part and writes the outline at the midpoint. On both tracks the tags,
+drafts part by part, starts the working BBP outline during setup, and writes the
+agent/editor synopsis at the midpoint. On both tracks the tags,
 Law 1 and the contradiction rule hold; the conversational track logs open questions in
 the outline's **Flagged for revision** and decisions in `bible/decisions.md`.
 
