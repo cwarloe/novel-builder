@@ -1,0 +1,43 @@
+{
+  "reader": "19-year-old",
+  "scores": [
+    {
+      "part": 1,
+      "score": 3,
+      "comment": "I wanted to know whether June would use the key.",
+      "quotes": [
+        {
+          "part": 1,
+          "quote": "June put the key back in the cup."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "score": 5,
+      "comment": "The clerk changes the pace of the scene.",
+      "quotes": [
+        {
+          "part": 2,
+          "quote": "He took the chair beside her."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Gut reaction",
+      "notes": [
+        {
+          "comment": "I understood the relationship as soon as the clerk brought two drinks.",
+          "quotes": [
+            {
+              "part": 2,
+              "quote": "carrying two mugs"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "reader": "General fiction",
+  "scores": [
+    {
+      "part": 1,
+      "score": 5,
+      "comment": "I wanted to know whether June would use the key.",
+      "quotes": [
+        {
+          "part": 1,
+          "quote": "June put the key back in the cup."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "score": 4,
+      "comment": "The clerk changes the pace of the scene.",
+      "quotes": [
+        {
+          "part": 2,
+          "quote": "We get five minutes"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Gut reaction",
+      "notes": [
+        {
+          "comment": "The object and the stuck clock gave me something concrete to follow.",
+          "quotes": [
+            {
+              "part": 1,
+              "quote": "At noon the hands stuck together."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

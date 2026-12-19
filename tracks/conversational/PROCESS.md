@@ -273,6 +273,10 @@ bible instead of being lost.
 On the revised draft, run cold readers again. Same prompts, fresh sessions, no access to
 round one. What they still flag is what round one didn't fix.
 
+For reader reactions across four audience perspectives, use the [audience panel](AUDIENCE-PANEL.md).
+It provides parallel reader prompts, comparable engagement logs, and an HTML review that links
+comments to manuscript passages and back.
+
 ---
 
 ## Hypotheses to test on the next book

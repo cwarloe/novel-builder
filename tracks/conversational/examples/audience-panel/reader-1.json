@@ -1,0 +1,43 @@
+{
+  "reader": "Traditional Christian",
+  "scores": [
+    {
+      "part": 1,
+      "score": 4,
+      "comment": "I wanted to know whether June would use the key.",
+      "quotes": [
+        {
+          "part": 1,
+          "quote": "June put the key back in the cup."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "score": 4,
+      "comment": "The clerk changes the pace of the scene.",
+      "quotes": [
+        {
+          "part": 2,
+          "quote": "He took the chair beside her."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Gut reaction",
+      "notes": [
+        {
+          "comment": "June's restraint made me curious about what she owed the clerk.",
+          "quotes": [
+            {
+              "part": 1,
+              "quote": "June found the spare key"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
