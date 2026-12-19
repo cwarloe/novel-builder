@@ -10,9 +10,11 @@ Run this panel when you want to know how a complete draft lands with readers. Th
 
 ### Coordinator prompt
 
-> Launch the four audience readers now in fresh, independent contexts. Give each worker only the pinned manuscript, the common prompt, its assigned lens, and the JSON output contract. Have each save its own checkpoint and final report. Wait for the four reports, preserving partial work if a worker stops. Verify coverage and citations before comparing scores. Report unanimous strengths, low stretches, sharp disagreements, and any missing work. Deliver the requested Word or HTML review and leave revision choices with the author.
+> Launch the four audience readers now in fresh, independent contexts. Give each worker only the pinned manuscript, the common prompt, its assigned lens, and the JSON output contract. Have each save its own checkpoint and final report. Wait for the four reports, preserving partial work if a worker stops. Verify coverage and citations before comparing scores. Report unanimous strengths, low stretches, sharp disagreements, and any missing work. Build both reviews from the same pinned manuscript and verified reports. Deliver the HTML first for comparison, then the Word manuscript with named comments for reading in context. Leave revision choices with the author.
 
-### Build the report
+### 1. Build the HTML comparison first
+
+Start here to compare engagement by part, spot agreement and disagreement, and follow each comment to its evidence.
 
 Use Python 3 and the JSON output contract in the prompt. The bundled example is invented and can be built from the conversational track directory.
 
@@ -24,9 +26,9 @@ For a real run, substitute the pinned manuscript, destination under the book's r
 
 Read the build messages before circulating the review. Missing scores are visibly blank and omitted from the row mean. Quotes that cannot be found are shown without a passage link. Test an early and late citation, including return from a full part and from the score log, at phone width. The HTML contains the manuscript, so keep real inputs and generated reports in the book's authorized storage.
 
-### Build a manuscript-first Word review
+### 2. Build the commented Word manuscript
 
-Choose Word when the author wants to read the novel in order and open notes as they come up. Build one DOCX containing the complete manuscript in 12-point Arial. Numbered parts are Word headings for the Navigation pane. The four audience readers appear as separate comment authors. Add the returning continuity editor as a fifth author when its report is ready. It uses the same JSON schema with an empty `scores` array. For a finding that compares two passages, put the primary one first and include both in `quotes`.
+After the HTML comparison, use Word to read the novel in order and open notes as they come up. Build one DOCX containing the complete manuscript in 12-point Arial. Numbered parts are Word headings for the Navigation pane. The four audience readers appear as separate comment authors. Add the returning continuity editor as a fifth author when its report is ready. It uses the same JSON schema with an empty `scores` array. For a finding that compares two passages, put the primary one first and include both in `quotes`.
 
 Install Pandoc and Python 3 with `python-docx==1.2.0`, then run from the conversational track directory:
 
