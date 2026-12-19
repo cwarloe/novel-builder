@@ -14,7 +14,8 @@ see [`../README.md`](../README.md) for when to use which.
 
 Start a book: make `books/<slug>/bible/`, copy the five bible templates
 (`STORY-BIBLE`, `OUTLINE`, `CHARACTER-GUARDRAILS`, `DECISIONS`, `RUNNING-LISTS`) into it,
-copy the [BBP template](../../templates/BBP-STORY-OUTLINE.html) to `bible/bbp-story-outline.html`,
+copy the [BBP outline source](../../templates/bbp-outline.md) to `bible/bbp-outline.md` and build
+`bible/bbp-story-outline.html` from it with `scripts/bbp_outline.py` (see the [guide](../../docs/bbp-story-outline.md)),
 copy `BRIEF.md` to the book's folder,
 and begin at Stage 0 of `PROCESS.md`. The changes marked *hypothesis* in `PROCESS.md` are
 untested; see its last section.
